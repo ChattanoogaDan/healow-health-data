@@ -1,0 +1,23 @@
+# Never commit health data, tokens or local state.
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.enc
+*.enc.tmp
+.healow-health-data/
+*.log
+*.json
+*.ndjson
+*.csv
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.gif
+*.har
+exports/
+downloads/
+screenshots/
